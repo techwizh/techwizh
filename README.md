@@ -140,3 +140,99 @@ const victor = {
 <p align="center">
   <i>⚡ Always learning. Always building. Always improving.</i>
 </p>
+
+<!-- CONNECT WITH ME -->
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  Let's connect, collaborate, and build something amazing!
+</p>
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/victor-kioko-2ab482372/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://github.com/techwizh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <a href="mailto:victorsila227@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <a href="https://github.com/techwizh/personal-portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=
+
+      <!-- GITHUB ANALYTICS -->
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <i>My coding journey, contributions, and development activity.</i>
+</p>
+
+<br>
+
+<!-- GITHUB STATISTICS -->
+
+<h3 align="center">⚡ GitHub Statistics</h3>
+
+<div align="center">
+
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=techwizh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=BD00FF&text_color=FFFFFF"
+    alt="Victor's GitHub Statistics"
+    height="180"
+  />
+
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=techwizh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"
+    alt="Victor's Most Used Languages"
+    height="180"
+  />
+
+</div>
+
+<br>
+
+<!-- GITHUB STREAK -->
+
+<h3 align="center">🔥 GitHub Contribution Streak</h3>
+
+<div align="center">
+
+  <img
+    src="https://streak-stats.demolab.com?user=techwizh&theme=tokyonight&hide_border=true&background=0D1117&ring=BD00FF&fire=00D9FF&currStreakLabel=00D9FF"
+    alt="Victor's GitHub Streak"
+    width="75%"
+  />
+
+</div>
+
+<br>
+
+<!-- CONTRIBUTION GRAPH -->
+
+<h3 align="center">📈 Contribution Activity Graph</h3>
+
+<div align="center">
+
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=techwizh&bg_color=0D1117&color=00D9FF&line=BD00FF&point=FFFFFF&area=true&hide_border=true"
+    alt="Victor's GitHub Activity Graph"
+    width="100%"
+  />
+
+</div>
+
+<br>
+
+<p align="center">
+  <i>💻 Every commit is another step toward becoming a better developer.</i>
+</p>
+
+<hr>
+
