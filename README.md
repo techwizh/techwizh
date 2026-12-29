@@ -79,17 +79,64 @@ const victor = {
 };
 
 
-<!--
-**techwizh/techwizh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<!-- TECH STACK -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 align="center">🛠️ Tech Stack & Tools</h2>
+
+<p align="center">
+  Technologies I use, explore, and continue learning.
+</p>
+
+<h3 align="center">💻 Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,dart&theme=dark" alt="Programming Languages" />
+</p>
+
+<h3 align="center">🎨 Frontend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,flutter&theme=dark" alt="Frontend Technologies" />
+</p>
+
+<h3 align="center">⚙️ Backend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,firebase&theme=dark" alt="Backend Technologies" />
+</p>
+
+<h3 align="center">🗄️ Databases</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&theme=dark" alt="Database Technologies" />
+</p>
+
+<h3 align="center">🔧 Developer Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,docker&theme=dark" alt="Developer Tools" />
+</p>
+
+<h3 align="center">☁️ Cloud & Deployment</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=azure,aws,vercel,netlify,githubactions&theme=dark" alt="Cloud Technologies" />
+</p>
+
+<br>
+
+<h3 align="center">📚 Currently Exploring</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Data_Engineering-0078D4?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/ETL_Pipelines-8A2BE2?style=for-the-badge&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cybersecurity-00BFA6?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mobile_Development-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+</p>
+
+<br>
+
+<p align="center">
+  <i>⚡ Always learning. Always building. Always improving.</i>
+</p>
