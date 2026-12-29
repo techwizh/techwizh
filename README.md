@@ -1,3 +1,11 @@
+<div align="center">
+  <img
+    src="./techwizh-banner.png"
+    alt="Victor Kioko | TECHWIZH"
+    width="100%"
+  />
+</div>
+
 ## Hi there 👋
 
 <!--
