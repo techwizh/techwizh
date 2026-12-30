@@ -254,3 +254,34 @@ const victor = {
 
 <br>
 
+<!-- CONTRIBUTION SNAKE -->
+
+<h2 align="center">🐍 My Contribution Journey</h2>
+
+<p align="center">
+  <i>Every contribution is another step forward.</i>
+</p>
+
+<div align="center">
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/techwizh/techwizh/output/github-snake-dark.svg"
+    />
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/techwizh/techwizh/output/github-snake.svg"
+    />
+
+    <img
+      src="https://raw.githubusercontent.com/techwizh/techwizh/output/github-snake.svg"
+      alt="TECHWIZH Animated Contribution Snake"
+      width="100%"
+    />
+  </picture>
+
+</div>
+
+<br>
