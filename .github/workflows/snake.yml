@@ -1,0 +1,30 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+permissio*s:
+  contents: write
+
+jobs:
+  gene*ate:
+    runs-on: ubuntu-latest
+
+ *  steps:
+      - name: Generate sn*ke animation
+        uses: Platane*snk/svg-only@v3
+        with:
+    *     github_user_name: techwizh
+  *       outputs: |
+            dist*github-snake.svg?color_snake=%2300*9FF&color_dots=%230D1117,%231D3557*%233B82F6,%238B5CF6,%23BD00FF
+    *       dist/github-snake-dark.svg?*alette=github-dark&color_snake=%23*0D9FF
+
+      - name: Publish snake*animation
+        uses: crazy-max/*haction-github-pages@v4
+        wi*h:
+          target_branch: output*          build_dir: dist
+        *nv:
+          GITHUB_TOKEN: ${{ se*rets.GITHUB_TOKEN }}
