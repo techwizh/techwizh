@@ -236,3 +236,21 @@ const victor = {
 
 <hr>
 
+<!-- GITHUB TROPHIES -->
+
+<h2 align="center">🏆 GitHub Achievements</h2>
+
+<p align="center">
+  <i>Celebrating progress, consistency, and continuous learning.</i>
+</p>
+
+<div align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=techwizh&theme=discord&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=4"
+    alt="Victor Kioko's GitHub Trophies"
+    width="100%"
+  />
+</div>
+
+<br>
+
